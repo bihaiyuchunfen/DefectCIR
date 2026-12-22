@@ -1,0 +1,23 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Local datasets
+/data/
+/datasets/
+/DefectCIR_v3/
+
+# Weights and experiment outputs
+/models/
+/checkpoints/
+/results/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.log

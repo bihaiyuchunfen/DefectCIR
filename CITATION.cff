@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: "If you use DefectCIR in your research, please cite the accompanying paper."
+title: DefectCIR
+type: software
+authors:
+  - given-names: Liqun
+    family-names: Ma
+  - given-names: Guangyu
+    family-names: Gao
+  - given-names: Yukun
+    family-names: An
+preferred-citation:
+  type: article
+  title: "DefectCIR: Benchmarking and Defect-Aware Learning for Industrial Composed Image Retrieval (ChinaMM 2026)"
+  authors:
+    - given-names: Liqun
+      family-names: Ma
+    - given-names: Guangyu
+      family-names: Gao
+    - given-names: Yukun
+      family-names: An
+  journal: Multimedia Systems
+  status: in-press
