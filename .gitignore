@@ -10,6 +10,9 @@ venv/
 /data/
 /datasets/
 /DefectCIR_v3/
+/dataset/images/
+/dataset/masks/
+/dataset/*.zip
 
 # Weights and experiment outputs
 /models/

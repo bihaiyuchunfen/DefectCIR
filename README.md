@@ -23,18 +23,7 @@ python -m pip install -r requirements.txt
 
 ## Dataset
 
-Set `DEFECTCIR_DATA_ROOT` to an existing copy of DefectCIR. The original paper split has 6,911 training pairs, 1,481 validation queries, and 1,482 test queries. All three stages read the `caption` field.
-
-```text
-DefectCIR/
-  captions/cap.{train,val,test}.json
-  image_splits/split.{train,val,test}.json
-  images/<image_id>.png
-```
-
-```bash
-export DEFECTCIR_DATA_ROOT=/path/to/DefectCIR
-```
+Follow the [dataset setup guide](dataset/README.md) to download the restored reference images and reconstruct the targets and masks from 3CAD. The original paper split has 6,911 training pairs, 1,481 validation queries, and 1,482 test queries. All three stages read the `caption` field.
 
 ## Train and validate
 
